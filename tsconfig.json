@@ -1,0 +1,10 @@
+{
+  "extends": "@react-native/typescript-config/tsconfig.json",
+  "compilerOptions": {
+    "checkJs": false,
+    "noImplicitAny": false,
+    "strict": false,
+    "jsx": "react-jsx",
+    "module": "esnext"
+  }
+}
